@@ -1,0 +1,15 @@
+## without libraries
+
+sentence = "this is the jiet jodhpur"
+tokens = sentence.split()
+print(tokens)
+
+
+## with libraries
+
+import nltk
+nltk.download('punkt_tab')
+from nltk.tokenize import word_tokenize
+sentence = "this is jiet jodhpur" 
+tokens = word_tokenize(sentence)
+print(tokens)
